@@ -17,10 +17,9 @@ body {
   letter-spacing: -0.14px;
   line-height: 1.45;
   cursor: none;
-  overflow: hidden;
+  overflow: hidden; /* scroll handled by .scroll-container, prevents double scrollbar */
 }
 
-/* bug #5: cursor:none 只寫在這裡 */
 a, button, canvas, [role="button"] { cursor: none; }
 
 /* Cursor */
